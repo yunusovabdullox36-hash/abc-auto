@@ -1,0 +1,11 @@
+/* Custom Swiper styles */
+.swiper {
+  width: 85%;
+  height: 100%;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
